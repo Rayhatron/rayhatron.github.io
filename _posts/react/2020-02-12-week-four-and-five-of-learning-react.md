@@ -8,6 +8,7 @@ tags:
     - react.js
     - redux
     - flux
+redirect_to: https://rufaro.madamombe.com/writing/week-four-and-five-of-learning-react/
 ---
 
 I thought that week three was bad but things just went downhill since then. Well, that's not entirely true. In week four of learning React, I did make some progress but in week five not so much because something interesting started happening at work. Let me explain.

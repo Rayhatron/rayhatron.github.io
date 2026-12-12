@@ -8,6 +8,7 @@ tags:
     - hng internship
     - figma
     - design and code
+redirect_to: https://rufaro.madamombe.com/writing/hng-internship-2018-stage-1-design-and-a-bit-of-code/
 ---
 
 So recently, a friend pointed me in the direction of an interesting place. Out of curiosity, I decided to check it out and boy was I amazed. You know the feeling you get when you travel for the first time and you experience a different culture? Yeah, I had that all while sitting in my room on my laptop.

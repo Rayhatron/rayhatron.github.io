@@ -9,6 +9,7 @@ tags:
     - javascript30
 
 
+redirect_to: https://rufaro.madamombe.com/writing/day-1-of-30-days-of-javascript-fun-with-piano-keys/
 ---
 
 

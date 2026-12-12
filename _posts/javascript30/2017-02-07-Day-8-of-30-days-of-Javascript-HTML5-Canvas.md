@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-8-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-8-of-30-days-of-javascript-html5-canvas/
 ---
 
 I'm no artist but I sure had a lot of fun doing this challenge. 

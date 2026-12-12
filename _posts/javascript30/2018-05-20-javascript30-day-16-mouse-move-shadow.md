@@ -5,6 +5,7 @@ date: 2018-05-20
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-16-mouse-move-shadow/
 ---
 
 You know something about the web, it can awfully look similar whichever way you look because there are many themes that you can download and often if you get the best you're also getting what your competition has.

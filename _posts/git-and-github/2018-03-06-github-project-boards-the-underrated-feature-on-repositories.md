@@ -7,6 +7,7 @@ tags:
     - github
     - git
     - github project boards
+redirect_to: https://rufaro.madamombe.com/writing/github-project-boards-the-underrated-feature-on-repositories/
 ---
 
 You've probably heard the saying a person without a plan is planning to fail right? I'm one of the people who has validated that statement time and again before whenever an interesting side project idea comes to mind. 

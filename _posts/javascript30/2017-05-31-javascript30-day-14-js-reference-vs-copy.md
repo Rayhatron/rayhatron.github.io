@@ -5,6 +5,7 @@ date: 2017-05-31
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-14-js-reference-vs-copy/
 ---
 
 Today's post is going to be a quick and short recap as some of the stuff that I encountered in the challenge, I already new about them.

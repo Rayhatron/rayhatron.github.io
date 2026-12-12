@@ -7,6 +7,7 @@ permalink: /blog/:title/
 tags: 
     - react.js
     - freecodecamp
+redirect_to: https://rufaro.madamombe.com/writing/week-one-of-learning-react/
 ---
 
 So 2019 wasn't the best year for me when it comes to improving my skills outside of what my job currently needs. I failed to achieve my goal of learning React so in 2020, I've decided to make sure that gets done no matter what.

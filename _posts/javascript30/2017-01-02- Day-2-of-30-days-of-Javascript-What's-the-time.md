@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-2-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-2-of-30-days-of-javascript-whats-the-time/
 ---
 
 

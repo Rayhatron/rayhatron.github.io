@@ -7,6 +7,7 @@ permalink: /blog/:title/
 tags: 
     - hng internship
     - design
+redirect_to: https://rufaro.madamombe.com/writing/9-cool-designs-from-hng-internship-2018-stage-1/
 ---
 
 So a few days ago [we talked about HNG Internship](/blog/hng-internship-2018-stage-1-design-and-a-bit-of-code/){:target="_blank"}, the 3-month remote internship by [Hotels.ng](https://hotels.ng/){:target="_blank"} that is bringing some of the most talented developers into the spotlight by challenging them.

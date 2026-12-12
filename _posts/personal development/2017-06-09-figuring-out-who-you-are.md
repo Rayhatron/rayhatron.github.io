@@ -5,6 +5,7 @@ date: 2017-06-09
 permalink: /blog/personal-development/:title/
 tags: 
     - personal development
+redirect_to: https://rufaro.madamombe.com/writing/figuring-out-who-you-are/
 ---
 
 Hi, so I've decided to share some thoughts that have been on my mind the past couple of weeks. This isn't anything new and some of you may have probably heard about it but here's my take on the subject of figuring out who you are. 

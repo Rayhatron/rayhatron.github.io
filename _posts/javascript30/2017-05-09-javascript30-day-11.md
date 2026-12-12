@@ -6,6 +6,7 @@ permalink: /blog/javascript/:title/
 image: "../images/blog/javascript30/day-11.png"
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-11/
 ---
 
 Embedding videos into websites is a common thing when building dynamic and interactive sites. The challenging task comes when you have to customize the player.

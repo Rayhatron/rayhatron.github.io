@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-5-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-5-of-30-days-of-javascript-flex-panels-image-gallery/
 ---
 
 Even though this is a Javascript practice series, today

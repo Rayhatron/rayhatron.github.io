@@ -5,6 +5,7 @@ date: 2017-10-01
 permalink: /blog/personal-development/:title/
 tags: 
     - personal development
+redirect_to: https://rufaro.madamombe.com/writing/so-ive-moved-from-windows-10-to-linux/
 ---
 
 Okay so I pretty much grew up with windows around me. Well, I don't mean the windows that are on the walls of the house though i've seen my fair share of those. I mean Windows the operating system, you know Windows XP, Vista, 7 etc. Yeah that. 

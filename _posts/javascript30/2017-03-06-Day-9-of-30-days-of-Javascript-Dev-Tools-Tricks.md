@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-9-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-9-of-30-days-of-javascript-dev-tools-tricks/
 ---
 
 It all starts with `console.log()`, however, that is not where it all ends. 

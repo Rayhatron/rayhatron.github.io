@@ -5,6 +5,7 @@ date: 2017-05-24
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-13-slide-in-on-scroll/
 ---
 
 Many of us use the internet on a daily basis to access websites and we all want a good experience while doing it. Now as a web developer, it is my job to make websites that are user-friendly and engaging. How do I actually achieve that? Let's take a look one example in this post.

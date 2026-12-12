@@ -9,6 +9,7 @@ tags:
     - git
     - github
     - php
+redirect_to: https://rufaro.madamombe.com/writing/hng-internship-2018-stage-2-git-and-github-for-code-collaboration/
 ---
 
 Right, been a minute since we spoke and last time you got to take a look at some [cool designs that people created in stage 1 of the HNG Internship](/blog/9-cool-designs-from-hng-internship-2018-stage-1/){:target="_blank"}. Well, today we'll be taking a look at what stages 2 had in store for people.

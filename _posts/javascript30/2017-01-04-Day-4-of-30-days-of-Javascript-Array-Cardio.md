@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-4-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-4-of-30-days-of-javascript-array-cardio/
 ---
 
 
