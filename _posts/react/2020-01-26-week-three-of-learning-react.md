@@ -8,6 +8,7 @@ tags:
     - react.js
     - redux
     - flux
+redirect_to: https://rufaro.madamombe.com/writing/week-three-of-learning-react/
 ---
 
 Okay this week was definitely not my best or favourite one. Simply because I didn't actual get to write any code to solidify what I was learning. For week three, we took a look at Redux which is state management tool. Now why might we want to manage state ?

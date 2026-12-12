@@ -6,6 +6,7 @@ date: 2017-01-27
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-7-of-30-days-of-javascript-array-cardio-2/
 ---
 
 Today's challenge was the second installement of Array cardio.

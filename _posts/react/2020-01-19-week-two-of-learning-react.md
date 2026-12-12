@@ -8,6 +8,7 @@ tags:
     - react.js
     - freecodecamp
     - react native
+redirect_to: https://rufaro.madamombe.com/writing/week-two-of-learning-react/
 ---
 
 Week two was fantastic, I really got to see what React is about outside of creating components. I got to learn about state, fetching data from external APIs and navigation. Now I have to clarify the last part as it wasn't React web that I was working with during week two.

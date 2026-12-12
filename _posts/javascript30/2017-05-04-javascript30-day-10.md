@@ -5,6 +5,7 @@ date: 2017-05-04
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-10/
 ---
 
 Checkboxes have been a fundamental part of web experiences like mail and forms. Today we will take a look at one key implementation that has made deleting multiple emails painless.

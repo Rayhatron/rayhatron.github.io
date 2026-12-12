@@ -5,6 +5,7 @@ date: 2017-05-05
 permalink: /blog/e-learning/:title/
 tags: 
     - google
+redirect_to: https://rufaro.madamombe.com/writing/google-digital-skills-training-benefits/
 ---
 
 Many people have probably seen a flyer as the one below or visited the <a href="http://afrodigital.org/" target="_blank" title="AfroDigital website">AfroDigital</a> site but most don't really understand how they can benefit from attending a Google Digital Skills Training. 

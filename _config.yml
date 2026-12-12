@@ -51,6 +51,7 @@ plugins:
   - jekyll-sitemap
   - jemoji
   - jekyll-paginate
+  - jekyll-redirect-from
 markdown: kramdown
 sass:
   style: compressed
@@ -62,8 +63,6 @@ exclude:
   - Gemfile.lock
   - CNAME
   - LICENSE
-paginate: 6
-paginate_path: /blog/page-:num/
 excerpt_separator: <!--more-->
 highlighter: rouge
 locale: "en"

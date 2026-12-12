@@ -5,6 +5,7 @@ date: 2017-09-03
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-15-local-storage/
 ---
 
 A website or web app is no good if it loses it's data once the page has been refreshed. So how does one actually keep that data persisting without the need of an online database? Local storage might be the answer. 

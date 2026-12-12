@@ -9,6 +9,7 @@ tags:
     - phpmyadmin
     - sql
     - bot
+redirect_to: https://rufaro.madamombe.com/writing/hng-internship-2018-stage-4-making-a-bot-in-the-culling-place/
 ---
 
 Alright, maybe I should stop linking the intro of these posts to the difficulty of the stage. When we talked about [stage 3 of the HNG Internship](/blog/hng-internship-2018-stage-3-intro-to-phpmyadmin-and-sql/){:target="_blank"} I said it puts the "*C* in challenging", as true as that was, stage 4 nullifies that statement.

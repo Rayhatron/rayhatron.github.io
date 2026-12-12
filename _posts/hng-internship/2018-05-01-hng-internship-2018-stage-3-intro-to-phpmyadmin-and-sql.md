@@ -8,6 +8,7 @@ tags:
     - hng internship
     - phpmyadmin
     - sql
+redirect_to: https://rufaro.madamombe.com/writing/hng-internship-2018-stage-3-intro-to-phpmyadmin-and-sql/
 ---
 
 Oh boy, I think I spoke too soon last time we talked when I said that [stage 2 of the HNG Internship](/blog/hng-internship-2018-stage-2-git-and-github-for-code-collaboration/){:target="_blank"} was challenging. Stage 3 puts the *C* in challenging by upping the difficulty level by a solid amount of points. So was it so bad?

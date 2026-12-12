@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-6-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-6-of-30-days-of-javascript-ajax-type-ahead/
 ---
 
 Ha! I didn't think it would take me that long to compile a list of cities in Zimbabwe into a JSON file. 

@@ -7,6 +7,7 @@ permalink: /blog/:title/
 tags: 
     - hng internship
     - lessons learned
+redirect_to: https://rufaro.madamombe.com/writing/3-key-lessons-i-learned-from-taking-part-in-the-hng-internship-2018/
 ---
 
 At this point in time, the HNG Internship is left with just a few weeks before it ends in the first week of July 2018. I'd say this is a good time to reflect on some of the lessons that I learned from taking part in it. 

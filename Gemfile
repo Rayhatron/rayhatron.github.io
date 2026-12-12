@@ -27,6 +27,7 @@ gem "minima"
   gem 'jekyll-sitemap'
   gem 'jemoji'
   gem 'jekyll-paginate', '1.1.0'
+  gem 'jekyll-redirect-from'
 
 # Test the build
 group :test do

@@ -9,6 +9,7 @@ tags:
     - collaboration
     - teamwork
     - real world programming
+redirect_to: https://rufaro.madamombe.com/writing/hng-internship-2018-stage-5-and-6-getting-real/
 ---
 
 It's been a month now since the [HNG Internship officially kicked off](/blog/hng-internship-2018-stage-1-design-and-a-bit-of-code/) and we're now at the part of the internship where people really get to learn what real-world programming is like. 

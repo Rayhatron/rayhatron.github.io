@@ -5,6 +5,7 @@ date: 2019-09-02
 permalink: /blog/personal-development/:title/
 tags: 
     - personal development
+redirect_to: https://rufaro.madamombe.com/writing/my-experience-being-a-part-of-techzim-so-far/
 ---
 
 I've wanted to share more about my experience at Techzim for the longest time but always seemed to be too busy experiencing and not spending time documenting. Happy to finally take the time to let you in on what it has been like being a web developer at Techzim.

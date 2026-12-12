@@ -7,6 +7,7 @@ image: "../images/blog/javascript30/day-3-of-javascript-30.jpg"
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/day-3-of-30-days-of-javascript-control-css-variables/
 ---
 
 Exercise was about manipulating CSS variables with JS. 

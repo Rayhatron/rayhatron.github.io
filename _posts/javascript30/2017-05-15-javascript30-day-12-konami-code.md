@@ -5,6 +5,7 @@ date: 2017-05-15
 permalink: /blog/javascript/:title/
 tags: 
     - javascript30
+redirect_to: https://rufaro.madamombe.com/writing/javascript30-day-12-konami-code/
 ---
 
 Every seasoned gamer knows what the konami code is. Incase you aren't a gamer, I'll explain what it is shortly. Then we'll take a look at how we can implement the same functionality on the web through JavaScript to create some cool easter eggs in our websites or web apps. 
